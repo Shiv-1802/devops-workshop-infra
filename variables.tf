@@ -37,3 +37,15 @@ variable "ingress_rules" {
 # -------------------------Jenkins file variables-------------------
 variable "fileName" { type = string }
 variable "filePermission" { type = string }
+
+variable "root_volume_size" {
+  description = "Size of the root EBS volume in GB."
+  type        = number
+  default     = 50
+}
+
+variable "instance_name" {
+  description = "name tag for the Jenkins"
+  type        = string
+  default     = "workshop-Jenkins"
+}
